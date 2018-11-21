@@ -209,3 +209,12 @@ Section | SecName | SecPercent
 
 
 video presentation https://youtu.be/brM9V1Lf9YQ
+
+Reference
+1.1NF, 2NF, 3NF and BCNF in Database Normalization. (n.d.). Retrieved 11 21, 2018, from http://www.studytonight.com/dbms/database-normalization.php
+2.Date, C. J. (1999). An Introduction to Database Systems. Addison-Wesley. Retrieved 11 21, 2018
+3.Julien, L. R., Liu, W., & Yu, H.-l. (2006). Normalization support in a database design tool. Retrieved 11 21, 2018, from http://freepatentsonline.com/y2007/0168334.html
+4.Kostoff, R. N., & Martinez, W. L. (2005). Is citation normalization realistic. Journal of Information Science, 31(1), 57-61. Retrieved 11 21, 2018, from http://journals.sagepub.com/doi/abs/10.1177/0165551505049260
+5.Wang, T. J., Du, H., & Lehmann, C. M. (2010). Accounting For The Benefits Of Database Normalization. American Journal of Business Education, 3(1), 41-52. Retrieved 11 21, 2018, from http://files.eric.ed.gov/fulltext/ej1060329.pdf
+
+
